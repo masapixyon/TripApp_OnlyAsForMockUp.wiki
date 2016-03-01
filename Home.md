@@ -6,3 +6,5 @@ Welcome to the TripApp_OnlyAsForMockUp wiki!
 <div style="max-width: 350px">
 <script src="http://speakerdeck.com/embed/42d155af6ab14970b56df5de7ebcef4e.js"></script>
 </div>
+
+http://speakerdeck.com/embed/4f9ea0ff09f952001f01846b.js
